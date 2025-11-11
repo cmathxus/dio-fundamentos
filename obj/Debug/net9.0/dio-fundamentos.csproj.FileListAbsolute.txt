@@ -1,0 +1,14 @@
+D:\projects\dio\dio-fundamentos\bin\Debug\net9.0\dio-fundamentos.exe
+D:\projects\dio\dio-fundamentos\bin\Debug\net9.0\dio-fundamentos.deps.json
+D:\projects\dio\dio-fundamentos\bin\Debug\net9.0\dio-fundamentos.runtimeconfig.json
+D:\projects\dio\dio-fundamentos\bin\Debug\net9.0\dio-fundamentos.dll
+D:\projects\dio\dio-fundamentos\bin\Debug\net9.0\dio-fundamentos.pdb
+D:\projects\dio\dio-fundamentos\obj\Debug\net9.0\dio-fundamentos.GeneratedMSBuildEditorConfig.editorconfig
+D:\projects\dio\dio-fundamentos\obj\Debug\net9.0\dio-fundamentos.AssemblyInfoInputs.cache
+D:\projects\dio\dio-fundamentos\obj\Debug\net9.0\dio-fundamentos.AssemblyInfo.cs
+D:\projects\dio\dio-fundamentos\obj\Debug\net9.0\dio-fundamentos.csproj.CoreCompileInputs.cache
+D:\projects\dio\dio-fundamentos\obj\Debug\net9.0\dio-fundamentos.dll
+D:\projects\dio\dio-fundamentos\obj\Debug\net9.0\refint\dio-fundamentos.dll
+D:\projects\dio\dio-fundamentos\obj\Debug\net9.0\dio-fundamentos.pdb
+D:\projects\dio\dio-fundamentos\obj\Debug\net9.0\dio-fundamentos.genruntimeconfig.cache
+D:\projects\dio\dio-fundamentos\obj\Debug\net9.0\ref\dio-fundamentos.dll
